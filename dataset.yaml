@@ -1,0 +1,12 @@
+path: /Users/jujangchoi/capani/dataset
+train: images/train
+val: images/val
+
+nc: 6
+names:
+  0: A1_농피증
+  1: A2_비듬_각질_상피성잔고리
+  2: A3_구진_플라크
+  3: A4_태선화_과다색소침착
+  4: A5_미란_궤양
+  5: A6_결절_종괴

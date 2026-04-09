@@ -1,0 +1,13 @@
+venv/
+dataset/
+data/
+라벨링데이터/
+work_dirs/
+outputs/
+.DS_Store
+__pycache__/
+*.pyc
+*.pth
+*.egg-info/
+.ipynb_checkpoints/
+*.pdf

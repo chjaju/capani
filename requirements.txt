@@ -1,0 +1,24 @@
+# 핵심 프레임워크
+torch>=2.1.0
+torchvision>=0.16.0
+
+# MMDetection (Cascade Mask RCNN + Mask2Former 모두 지원)
+mmengine>=0.10.0
+mmcv>=2.1.0
+mmdet>=3.3.0
+
+# 앙상블
+ensemble-boxes>=1.0.9
+
+# 이미지 처리 & 증강
+opencv-python>=4.8.0
+albumentations>=1.3.0
+Pillow>=10.0.0
+
+# 실험 추적
+wandb>=0.16.0
+
+# 유틸리티
+numpy>=1.24.0
+tqdm>=4.65.0
+pycocotools>=2.0.7
